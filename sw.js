@@ -1,4 +1,4 @@
-const CACHE_NAME = 'aetheria-trpg-v1';
+const CACHE_NAME = 'aetheria-trpg-v2';
 const APP_SHELL = [
   './',
   './index.html',
